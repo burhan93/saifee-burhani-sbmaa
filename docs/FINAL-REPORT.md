@@ -88,8 +88,11 @@ on both, so image links survive either way.
 
 - The GitHub repository is **public** (`private: false`). All committed content is already public on
   the legacy site, and no secrets are committed. Confirm that public visibility is intended.
-- The repository was empty, so this branch became its **default branch**; there is no `main` yet. Nothing
-  was merged or created beyond the authorized branch. The admin decides how to set up `main`.
+- The repository was empty, so the working branch became the GitHub **default branch**. At the repo
+  owner's request (2026-12-03), `main` was created from commit `601efea`. The default branch is still the
+  working branch; switching it to `main` is a repo setting for the owner. If a Vercel project is later
+  connected with `main` as its production branch, pushes to `main` deploy to Production, but the site stays
+  noindex with no analytics and no lead delivery until `SITE_INDEXABLE=true` is set.
 
 ## Reproduce
 

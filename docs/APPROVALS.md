@@ -61,6 +61,6 @@ before production. No DNS change, `main` merge or production-domain switch witho
 | --- | --- | --- |
 | R1 | Connect Vercel project to this repo (request to Rimi/Hatim or designated admin) | PENDING |
 | R2 | Approve the Vercel review deployment | PENDING |
-| R3 | Merge to `main` | NOT AUTHORIZED |
+| R3 | Push to `main` | AUTHORIZED by repo owner (burhan93) in chat, 2026-12-03; `main` created at `601efea`. Does not approve SEO, design, legal or production launch |
 | R4 | Set `SITE_INDEXABLE=true` in Production | NOT AUTHORIZED |
 | R5 | DNS / production domain switch | NOT AUTHORIZED |
