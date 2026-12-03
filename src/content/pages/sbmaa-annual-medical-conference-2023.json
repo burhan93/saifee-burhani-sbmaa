@@ -1,0 +1,263 @@
+{
+ "legacy": {
+  "title": "SBMAA Annual Medical Conference 2023 - Saifee Burhani Medical Association America",
+  "description": "",
+  "canonical": "https://sbmedical.org/sbmaa-annual-medical-conference-2023/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "og_image": "https://sbmedical.org/wp-content/uploads/sbmaa-annual-conference-cover.webp"
+ },
+ "h1": "SBMAA Annual Medical Conference 2023",
+ "blocks": [
+  {
+   "t": "embed",
+   "kind": "youtube",
+   "src": "https://www.youtube.com/embed/videoseries?list=PL_851OdEbxddmm0FY10p1XSQDSK189mwm"
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-48-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-48.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-49-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-49.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-47-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-47.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-46-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-46.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-45-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-45.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-44-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-44.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-43-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-43.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-42-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-42.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-41-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-41.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-39-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-39.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-40-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-40.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-38-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-38.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-37-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-37.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-36-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-36.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-35-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-35.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-33-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-33.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-34-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-34.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-32-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-32.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-31-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-31.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-30-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-30.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-29-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-29.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-28-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-28.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-27-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-27.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-26-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-26.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-25-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-25.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-24-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-24.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-23-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-23.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-22-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-22.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-21-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-21.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-20-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-20.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-18-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-18.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-19-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-19.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-17-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-17.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-16-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-16.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-15-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-15.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-14-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-14.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-13-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-13.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-12-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-12.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-10-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-10.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-09-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-09.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-08-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-08.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-07-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-07.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-06-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-06.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-05-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-05.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-04-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-04.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-03-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-03.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-02-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-02.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-2023-gallery-01-400x284.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/wp-content/uploads/sbmaa-2023-gallery-01.webp"
+    }
+   ]
+  }
+ ],
+ "datePublished": "2023-05-15"
+}

@@ -1,0 +1,38 @@
+{
+ "legacy": {
+  "title": "Donate - Saifee Burhani Medical Association America",
+  "description": "",
+  "canonical": "",
+  "robots": "noindex, nofollow",
+  "og_image": ""
+ },
+ "h1": "Donate",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "Donations to SBMAA may be made by personal check, with “Saifee Burhani Medical Association America” as payee. Please write your E-jamaat number in the memo. Checks may be mailed to:"
+  },
+  {
+   "t": "h",
+   "level": 4,
+   "text": "Saifee Burhani Medical Association America (SBMAA)"
+  },
+  {
+   "t": "p",
+   "text": "5177 Douglas Fir Rd, Calabasas, CA 91302"
+  },
+  {
+   "t": "p",
+   "text": "Donations may also be made via wire transfer or zelle, using the information below. Please include your E-jamaat number in the memo."
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/wiretransfer-details-1.webp",
+   "alt": "Wire Transfer Details"
+  },
+  {
+   "t": "p",
+   "text": "SBMAA is an independent 501(c)3 registered charitable organization. Qualifying donations are eligible for tax deductions (conference registration does not qualify). SBMAA commits to confidentiality in data regarding contributions."
+  }
+ ]
+}

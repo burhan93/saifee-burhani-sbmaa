@@ -1,0 +1,150 @@
+{
+ "legacy": {
+  "title": "News and Events - Saifee Burhani Medical Association America",
+  "description": "",
+  "canonical": "https://sbmedical.org/news-and-events/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "og_image": ""
+ },
+ "h1": "News and Events",
+ "blocks": [
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Ijtemaa in Chicago with Shz Husain Bs"
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/report-araz_54-400x284.webp",
+     "alt": "Report Araz",
+     "href": "/wp-content/uploads/report-araz_54.webp"
+    },
+    {
+     "src": "/wp-content/uploads/report-araz_55-400x284.webp",
+     "alt": "Report Araz",
+     "href": "/wp-content/uploads/report-araz_55.webp"
+    },
+    {
+     "src": "/wp-content/uploads/report-araz_56-400x284.webp",
+     "alt": "Report Araz",
+     "href": "/wp-content/uploads/report-araz_56.webp"
+    },
+    {
+     "src": "/wp-content/uploads/report-araz_51-400x284.webp",
+     "alt": "Report Araz",
+     "href": "/wp-content/uploads/report-araz_51.webp"
+    },
+    {
+     "src": "/wp-content/uploads/report-araz_52-400x284.webp",
+     "alt": "Report Araz",
+     "href": "/wp-content/uploads/report-araz_52.webp"
+    },
+    {
+     "src": "/wp-content/uploads/report-araz_53-400x284.webp",
+     "alt": "Report Araz",
+     "href": "/wp-content/uploads/report-araz_53.webp"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Jamea Physical and Mental Health"
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/mombasa-1444h-gallery-400x284.webp",
+     "alt": "Mombasa – 1444H",
+     "href": "/wp-content/uploads/mombasa-1444h-gallery.webp"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Mombasa – 1444H"
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/surat-1445h-gallery-400x284.webp",
+     "alt": "Surat – 1445H",
+     "href": "/wp-content/uploads/surat-1445h-gallery.webp"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Surat – 1445H"
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Nairobi Jamea Fitness Bootcamp- Mombasa 1444"
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/Nairobi-Jamea-Fitness-Bootcamp-01-400x284.webp",
+     "alt": "Nairobi Jamea Fitness Bootcamp - Mombasa 1444",
+     "href": "/wp-content/uploads/Nairobi-Jamea-Fitness-Bootcamp-01.webp"
+    },
+    {
+     "src": "/wp-content/uploads/Nairobi-Jamea-Fitness-Bootcamp-02-400x284.webp",
+     "alt": "Nairobi Jamea Fitness Bootcamp - Mombasa 1444",
+     "href": "/wp-content/uploads/Nairobi-Jamea-Fitness-Bootcamp-02.webp"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Saifee Hospital Alliance"
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/saifee-hospital-alliance-02-400x284.webp",
+     "alt": "Saifee Hospital Alliance",
+     "href": "/wp-content/uploads/saifee-hospital-alliance-02.webp"
+    },
+    {
+     "src": "/wp-content/uploads/saifee-hospital-alliance-01-400x284.webp",
+     "alt": "Saifee Hospital Alliance",
+     "href": "/wp-content/uploads/saifee-hospital-alliance-01.webp"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Initial Founding Ijtemaa 2015"
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/sbmaa-gallery-01.webp",
+     "alt": "Gallery",
+     "href": "/wp-content/uploads/sbmaa-gallery-01.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-gallery-02.webp",
+     "alt": "Gallery",
+     "href": "/wp-content/uploads/sbmaa-gallery-02.webp"
+    },
+    {
+     "src": "/wp-content/uploads/sbmaa-gallery-03.webp",
+     "alt": "Gallery",
+     "href": "/wp-content/uploads/sbmaa-gallery-03.webp"
+    }
+   ]
+  }
+ ]
+}

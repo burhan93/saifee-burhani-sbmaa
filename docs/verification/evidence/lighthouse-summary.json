@@ -1,0 +1,274 @@
+{
+ "d-about-us": {
+  "url": "http://localhost:3000/about-us/",
+  "scores": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "0.3\u00a0s",
+  "CLS": "0.001",
+  "TBT": "0\u00a0ms",
+  "FCP": "0.2\u00a0s",
+  "SI": "0.2\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:59:24.679Z"
+ },
+ "d-contact-us": {
+  "url": "http://localhost:3000/contact-us/",
+  "scores": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "0.5\u00a0s",
+  "CLS": "0.001",
+  "TBT": "0\u00a0ms",
+  "FCP": "0.2\u00a0s",
+  "SI": "0.2\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:57:12.784Z"
+ },
+ "d-home": {
+  "url": "http://localhost:3000/",
+  "scores": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "0.5\u00a0s",
+  "CLS": "0.001",
+  "TBT": "10\u00a0ms",
+  "FCP": "0.3\u00a0s",
+  "SI": "0.3\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:56:49.461Z"
+ },
+ "d-mentorship": {
+  "url": "http://localhost:3000/mentorship/",
+  "scores": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "0.4\u00a0s",
+  "CLS": "0.001",
+  "TBT": "10\u00a0ms",
+  "FCP": "0.2\u00a0s",
+  "SI": "0.2\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:58:24.833Z"
+ },
+ "d-officers": {
+  "url": "http://localhost:3000/officers/",
+  "scores": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "0.5\u00a0s",
+  "CLS": "0.001",
+  "TBT": "0\u00a0ms",
+  "FCP": "0.3\u00a0s",
+  "SI": "0.3\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:57:35.668Z"
+ },
+ "d-sbmaa-annual-medical-conference-2024": {
+  "url": "http://localhost:3000/sbmaa-annual-medical-conference-2024/",
+  "scores": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "0.5\u00a0s",
+  "CLS": "0.001",
+  "TBT": "10\u00a0ms",
+  "FCP": "0.3\u00a0s",
+  "SI": "0.3\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:57:59.625Z"
+ },
+ "d-sponsor": {
+  "url": "http://localhost:3000/sponsor/",
+  "scores": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "0.3\u00a0s",
+  "CLS": "0.001",
+  "TBT": "0\u00a0ms",
+  "FCP": "0.2\u00a0s",
+  "SI": "0.2\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:58:48.133Z"
+ },
+ "m-about-us": {
+  "url": "http://localhost:3000/about-us/",
+  "scores": {
+   "performance": 98,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "2.2\u00a0s",
+  "CLS": "0.012",
+  "TBT": "100\u00a0ms",
+  "FCP": "0.8\u00a0s",
+  "SI": "0.8\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:58:59.735Z"
+ },
+ "m-contact-us": {
+  "url": "http://localhost:3000/contact-us/",
+  "scores": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "1.4\u00a0s",
+  "CLS": "0.012",
+  "TBT": "80\u00a0ms",
+  "FCP": "0.8\u00a0s",
+  "SI": "0.8\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:57:01.373Z"
+ },
+ "m-home-1": {
+  "url": "http://localhost:3000/",
+  "scores": {
+   "performance": 96,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "2.3\u00a0s",
+  "CLS": "0.012",
+  "TBT": "160\u00a0ms",
+  "FCP": "0.9\u00a0s",
+  "SI": "0.9\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:56:14.310Z"
+ },
+ "m-home-2": {
+  "url": "http://localhost:3000/",
+  "scores": {
+   "performance": 98,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "1.6\u00a0s",
+  "CLS": "0.012",
+  "TBT": "160\u00a0ms",
+  "FCP": "0.9\u00a0s",
+  "SI": "0.9\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:56:26.240Z"
+ },
+ "m-home-3": {
+  "url": "http://localhost:3000/",
+  "scores": {
+   "performance": 97,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "1.6\u00a0s",
+  "CLS": "0.012",
+  "TBT": "180\u00a0ms",
+  "FCP": "0.9\u00a0s",
+  "SI": "0.9\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:56:37.854Z"
+ },
+ "m-mentorship": {
+  "url": "http://localhost:3000/mentorship/",
+  "scores": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "1.4\u00a0s",
+  "CLS": "0.012",
+  "TBT": "80\u00a0ms",
+  "FCP": "0.8\u00a0s",
+  "SI": "0.8\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:58:13.463Z"
+ },
+ "m-officers": {
+  "url": "http://localhost:3000/officers/",
+  "scores": {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "1.6\u00a0s",
+  "CLS": "0.012",
+  "TBT": "90\u00a0ms",
+  "FCP": "0.9\u00a0s",
+  "SI": "0.9\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:57:24.162Z"
+ },
+ "m-sbmaa-annual-medical-conference-2024": {
+  "url": "http://localhost:3000/sbmaa-annual-medical-conference-2024/",
+  "scores": {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "1.6\u00a0s",
+  "CLS": "0.012",
+  "TBT": "130\u00a0ms",
+  "FCP": "0.9\u00a0s",
+  "SI": "0.9\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:57:47.258Z"
+ },
+ "m-sponsor": {
+  "url": "http://localhost:3000/sponsor/",
+  "scores": {
+   "performance": 97,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100,
+   "agentic-browsing": 100
+  },
+  "LCP": "2.4\u00a0s",
+  "CLS": "0.012",
+  "TBT": "130\u00a0ms",
+  "FCP": "0.8\u00a0s",
+  "SI": "0.8\u00a0s",
+  "lighthouseVersion": "13.7.0",
+  "fetchTime": "2026-12-03T15:58:36.387Z"
+ }
+}

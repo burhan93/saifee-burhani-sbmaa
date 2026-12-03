@@ -1,0 +1,22 @@
+{
+ "legacy": {
+  "title": "Shukran - Saifee Burhani Medical Association America",
+  "description": "",
+  "canonical": "https://sbmedical.org/shukran/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "og_image": ""
+ },
+ "h1": "Shukran",
+ "blocks": [
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/sbmaa-2026-logo.webp",
+   "alt": "Annual Medical Conference"
+  },
+  {
+   "t": "h",
+   "level": 2,
+   "text": "See you in New Jersey!"
+  }
+ ]
+}

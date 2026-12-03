@@ -1,0 +1,40 @@
+# Design QA — reference vs build
+
+Reference: https://gutenverse.jegstudio.com/travisa/ (live HTML demo; no Figma frames supplied —
+see `docs/design-inventory.md`). Build: local `next build` + `next start`, 2026-12-03, Chromium.
+
+## Method
+
+1. Full-page screenshots of the reference home page at 1440 and 390px, and of the build at
+   1920 / 1440 / 1366 / 768 / 390 / 375px (home and contact pages), after scrolling to trigger lazy images.
+2. Side-by-side visual comparison of the home page at 1440 and 390px. (The reference screenshots show the
+   vendor's demo stock photography, so they are **not committed**; build screenshots are in `design-qa/`.)
+3. Scripted responsive check of **all 31 pages × 6 widths = 186 page-widths**: horizontal overflow and
+   console/page errors.
+
+## Results
+
+| Check | Result |
+| --- | --- |
+| Home section order matches reference (top bar → header with CTA block → hero → 3 numbered overlapping cards → about collage + icon list → CTA panel over dark band → dark 3×2 card grid → 4-card grid with outline button → testimonial with counters → full-width image banner → news grid → footer) | PASSED (1440, 390) |
+| Typography: Roboto split headings (300/800), uppercase blue eyebrows, Open Sans body | PASSED (visual) |
+| Colours: primary #125fcd, navy #29313c, footer #1d222a | PASSED (tokens copied from the reference CSS) |
+| Buttons: 1px outline, letter-spaced uppercase label with arrow | PASSED (visual) |
+| Mobile stacking order at 390px matches reference | PASSED (visual) |
+| No horizontal overflow, 186 page-widths | PASSED (after fixing `/miles/` raw-URL buttons at 390/375) |
+| No JavaScript errors in console, 186 page-widths | PASSED |
+| Pixel-level diff against the reference | UNTESTED — content, images and text lengths differ by design (SBMAA content replaces demo content), so a pixel diff is not meaningful |
+| Hover / focus / open-menu states vs reference | PARTIAL — hover colours follow the reference CSS; no reference frames exist for focus/error states |
+| Inner page templates | UNTESTED against a reference — the reference has no equivalents for SBMAA's inner pages; built from the same tokens (NEEDS CONFIRMATION) |
+| Comparison on the Vercel review URL | UNTESTED — Vercel project not connected |
+
+## Screenshots in this folder
+
+`build-home-{1920,1440,1366,768,390,375}.jpg`, `build-contact-us-{…}.jpg` (downscaled to ≤720px wide).
+Note: the cookie bar is position-fixed, so in full-page captures it appears part-way down the page.
+
+## Visual differences requiring design-owner approval
+
+See `docs/design-inventory.md` §Deviations: white logo plate; grouped navigation; 1279px mobile
+breakpoint; cookie bar + accessibility widget + footer legal block; click-to-load embeds; SBMAA photos
+replacing demo imagery; inner templates without reference frames. Approval status: **PENDING**.

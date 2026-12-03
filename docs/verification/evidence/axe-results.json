@@ -1,0 +1,434 @@
+{
+ "desktop /": {
+  "violations": [],
+  "passes": 46,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /about-us/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /officers/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /testimonials/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /contact-us/": {
+  "violations": [],
+  "passes": 48,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /mentorship/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /ashara-scholarships/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /webinar/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /healthcare-professionals/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /news-and-events/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /miles/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /conference/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /conference/niyaz-e-hussain-as/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /conference-registration/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /abstract/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /live/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /shukran/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /conferences/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /conference-2025/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /sbmaa-annual-medical-conference-2024/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /sbmaa-annual-medical-conference-2023/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /sbmaa-annual-medical-conference-2022/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /category/past-events/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /sponsor/": {
+  "violations": [],
+  "passes": 48,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /important-links/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /donate/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /privacy-policy/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /accessibility-policy/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /terms-of-use/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /sitemap/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "desktop /this-route-does-not-exist/": {
+  "violations": [],
+  "passes": 43,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /": {
+  "violations": [],
+  "passes": 46,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /about-us/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /officers/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /testimonials/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /contact-us/": {
+  "violations": [],
+  "passes": 48,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /mentorship/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /ashara-scholarships/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /webinar/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /healthcare-professionals/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /news-and-events/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /miles/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /conference/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /conference/niyaz-e-hussain-as/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /conference-registration/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /abstract/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /live/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /shukran/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /conferences/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /conference-2025/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /sbmaa-annual-medical-conference-2024/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /sbmaa-annual-medical-conference-2023/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /sbmaa-annual-medical-conference-2022/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /category/past-events/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /sponsor/": {
+  "violations": [],
+  "passes": 48,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /important-links/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /donate/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /privacy-policy/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /accessibility-policy/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /terms-of-use/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /sitemap/": {
+  "violations": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ]
+ },
+ "mobile /this-route-does-not-exist/": {
+  "violations": [],
+  "passes": 43,
+  "incomplete": []
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "legacy": {
+  "title": "Miles for Moula — Shehrullah 1447 - Saifee Burhani Medical Association America",
+  "description": "",
+  "canonical": "https://sbmedical.org/miles/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "og_image": ""
+ },
+ "h1": "Miles for Moula — Shehrullah 1447",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "Under the SBMAA Harakat ma Barakat Initiative, mumineen are invited to join Miles for Moula in Shehrullah 1447 — a chance to build health, discipline, and community spirit. All you need is a step tracker / wearable."
+  },
+  {
+   "t": "h",
+   "level": 2,
+   "text": "The First Three Steps to take:"
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Step 1 — Register (required):"
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Register",
+     "href": "https://pci.jotform.com/form/260405454177153"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Step 2 — Join WhatsApp (required):"
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Join WhatsApp",
+     "href": "https://chat.whatsapp.com/IcEjNdnFZaKAtPkXzTVS2x"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Step 3 — Join StepUp (required):"
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Join StepUp",
+     "href": "https://join.thestepupapp.com/E77ZvO"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 4,
+   "text": "Weekly prizes + Karbala raffle"
+  },
+  {
+   "t": "p",
+   "text": "Choose your daily step commitment: 5k / 10k / 15k"
+  },
+  {
+   "t": "p",
+   "text": "Weekly prizes in each commitment level (grouped fairly by age + gender)"
+  },
+  {
+   "t": "p",
+   "text": "Karbala Raffle: Meet your goal daily = 1 raffle entry (entries add up all month)"
+  },
+  {
+   "t": "h",
+   "level": 4,
+   "text": "Team Competition"
+  },
+  {
+   "t": "p",
+   "text": "Team signup opens after individual registration closes — start organizing now."
+  },
+  {
+   "t": "p",
+   "text": "**Teams (max 7) must include:**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "1 participant 50+",
+    "1 man 30+",
+    "1 woman 30+",
+    "1 kid 15 and under"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "**IMPORTANT:** In StepUp, set your display name to match the name you register with , so your steps can be properly credited to you and your team!"
+  },
+  {
+   "t": "p",
+   "text": "**CHILDREN UNDER 15:** If your child does not have a smartwatch or phone, they can still use a Fitbit or other supported device to track steps. Create a StepUp account for them and sync their device as per the instructions here:"
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/device-list.webp",
+   "alt": "Device List"
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/sync-cover.webp",
+   "alt": "Sync"
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/fitbit-watch.webp",
+   "alt": "Watch"
+  }
+ ]
+}

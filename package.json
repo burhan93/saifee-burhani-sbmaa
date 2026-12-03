@@ -1,0 +1,19 @@
+{
+  "name": "sbmaa-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saifee Burhani Medical Association America website (Next.js)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

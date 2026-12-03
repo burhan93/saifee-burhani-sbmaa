@@ -1,0 +1,102 @@
+{
+ "legacy": {
+  "title": "Important Links - Saifee Burhani Medical Association America",
+  "description": "",
+  "canonical": "https://sbmedical.org/important-links/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "og_image": ""
+ },
+ "h1": "Important Links",
+ "blocks": [
+  {
+   "t": "h",
+   "level": 2,
+   "text": "Medical Directory"
+  },
+  {
+   "t": "p",
+   "text": "Join the SBMAA medical directory for SOS and our broader healthcare network:"
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "View Directory",
+     "href": "https://directory.sbmedical.org/"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 2,
+   "text": "SBMAA Membership"
+  },
+  {
+   "t": "p",
+   "text": "Become a member and help support SBMAA’s medical initiatives, mentorship, education, and community programs."
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Become A Member",
+     "href": "https://form.jotform.com/260733640977061"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 2,
+   "text": "Future Khidmat Opportunities"
+  },
+  {
+   "t": "p",
+   "text": "Interested in contributing your time, hunar, or maal toward future SBMAA initiatives and khidmat opportunities?"
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Be A Part of SBMAA's Success",
+     "href": "https://form.jotform.com/253124517341045"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 2,
+   "text": "Conference Feedback"
+  },
+  {
+   "t": "p",
+   "text": "Please share your feedback to help us improve future conferences."
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Share Your Feedback",
+     "href": "https://form.jotform.com/262803493543157"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 2,
+   "text": "2027 Conference – Request for Proposals"
+  },
+  {
+   "t": "p",
+   "text": "Interested in your Jamaat hosting the 7th Annual SBMAA Conference in Fall 2027? Submit a proposal here."
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Request for Proposals",
+     "href": "https://form.jotform.com/253124397560054"
+    }
+   ]
+  }
+ ]
+}

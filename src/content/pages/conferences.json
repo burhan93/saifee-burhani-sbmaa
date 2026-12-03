@@ -1,0 +1,105 @@
+{
+ "legacy": {
+  "title": "Conferences - Saifee Burhani Medical Association America",
+  "description": "Join us Nov. 8th to 10th for the 4th Annual SBMAA Conference in Los Angeles, California!",
+  "canonical": "https://sbmedical.org/conferences/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "og_image": ""
+ },
+ "h1": "Conferences",
+ "blocks": [
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Our Previous Conferences"
+  },
+  {
+   "t": "p",
+   "text": "SBMAA has conducted three national conferences for its members thus far, and is planning a fourth, for sharing information and expertise, presenting research, planning community initiatives, and facilitating networking and collaboration:"
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/sbmaa-2024-cover.webp",
+     "alt": "SBMAA Annual Medical Conference 2024",
+     "href": "/sbmaa-annual-medical-conference-2024/"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "[SBMAA Annual Medical Conference 2024](/sbmaa-annual-medical-conference-2024/)"
+  },
+  {
+   "t": "p",
+   "text": "**Los Angeles, CA**"
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Read more",
+     "href": "/sbmaa-annual-medical-conference-2024/"
+    }
+   ]
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/sbmaa-annual-conference-cover.webp",
+     "alt": "SBMAA Annual Medical Conference 2023",
+     "href": "/sbmaa-annual-medical-conference-2023/"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "[SBMAA Annual Medical Conference 2023](/sbmaa-annual-medical-conference-2023/)"
+  },
+  {
+   "t": "p",
+   "text": "**Dallas, TX** 157 attendees"
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Read more",
+     "href": "/sbmaa-annual-medical-conference-2023/"
+    }
+   ]
+  },
+  {
+   "t": "gallery",
+   "items": [
+    {
+     "src": "/wp-content/uploads/annual-conference-2022.jpg",
+     "alt": "SBMAA Annual Medical Conference 2022",
+     "href": "/sbmaa-annual-medical-conference-2022/"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "[SBMAA Annual Medical Conference 2022](/sbmaa-annual-medical-conference-2022/)"
+  },
+  {
+   "t": "p",
+   "text": "**Chicago, IL** 95 attendees"
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Read more",
+     "href": "/sbmaa-annual-medical-conference-2022/"
+    }
+   ]
+  }
+ ]
+}

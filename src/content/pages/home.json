@@ -1,0 +1,129 @@
+{
+ "legacy": {
+  "title": "Saifee Burhani Medical Association America",
+  "description": "SBMAA was founded to organize and harness the wealth of medical knowledge present in the American Dawoodi Bohra community.",
+  "canonical": "https://sbmedical.org/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "og_image": ""
+ },
+ "h1": null,
+ "blocks": [
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/sbmaa-2026-logo.webp",
+   "alt": "SBMAA 2026 | New Jersey"
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "6th Annual Medical Conference"
+  },
+  {
+   "t": "h",
+   "level": 4,
+   "text": "SAVE THE DATE — SBMAA 2026 | NEW JERSEY"
+  },
+  {
+   "t": "p",
+   "text": "Saifee Burhani Medical Association of America will be hosting its 6th annual conference in New Jersey, Friday, October 9th to Sunday, October 11th, to be attended by Mumineen healthcare professionals from across the US and Canada."
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Important Links",
+     "href": "/important-links/"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/why-join-sbmaa-cover.webp",
+   "alt": "Why Join SBMAA"
+  },
+  {
+   "t": "h",
+   "level": 5,
+   "text": "Our Membership"
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "SBMAA Directory and Second Opinion Service"
+  },
+  {
+   "t": "p",
+   "text": "All medical and healthcare professionals in North America have membership privileges with SBMAA. The number of such professionals is estimated to be 1000 at minimum, across dozens of specialties and healthcare fields, located in over 30 congregations across the United States and Canada."
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "SBMAA Directory",
+     "href": "https://directory.sbmedical.org/"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 6,
+   "text": "Strengthening Our Bonds"
+  },
+  {
+   "t": "h",
+   "level": 4,
+   "text": "SBMAA Mentorship Program"
+  },
+  {
+   "t": "h",
+   "level": 5,
+   "text": "Connecting students and medical professionals"
+  },
+  {
+   "t": "p",
+   "text": "SBMAA organizes mentorship program aimed at connecting students with medical professional mentors who will formally guide and advise the student through scheduled meetings and activities. [Find Out More](/mentorship/)"
+  },
+  {
+   "t": "h",
+   "level": 6,
+   "text": "In memoriam 1944-2023"
+  },
+  {
+   "t": "h",
+   "level": 4,
+   "text": "Dr. Hajar Poonawalla"
+  },
+  {
+   "t": "h",
+   "level": 5,
+   "text": "52 years of Pediatrics"
+  },
+  {
+   "t": "p",
+   "text": "With humility and kindness, Dr. Hajar did khidmat during the daur of Syedna Taher Saifuddin (RA), Syedna Mohammed Burhanuddin (RA), and Syedna Muffadal Saifuddin (TUS). Her legacy is one of leadership and inspiration to her fellow medical professionals, and of compassion and devotion to her patients. [Find Out More](/news-and-events/)"
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "SBMAA Collaboration & Initiatives"
+  },
+  {
+   "t": "p",
+   "text": "SBMAA has spearheaded a number of medical collaboration and initiatives, both in the United States and abroad."
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/gallery-grid.webp",
+   "alt": "Gallery"
+  },
+  {
+   "t": "buttons",
+   "items": [
+    {
+     "text": "Find Out More",
+     "href": "/news-and-events/"
+    }
+   ]
+  }
+ ]
+}

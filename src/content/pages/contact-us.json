@@ -1,0 +1,79 @@
+{
+ "legacy": {
+  "title": "Contact Us - Saifee Burhani Medical Association America",
+  "description": "",
+  "canonical": "https://sbmedical.org/contact-us/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "og_image": ""
+ },
+ "h1": "Contact Us",
+ "blocks": [
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/why-join-sbmaa-cover.webp",
+   "alt": "Why Join SBMAA"
+  },
+  {
+   "t": "h",
+   "level": 5,
+   "text": "Our Membership"
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Register With SBMAA?"
+  },
+  {
+   "t": "p",
+   "text": "All medical and healthcare professionals in North America have membership privileges with SBMAA. The number of such professionals is estimated to be 1000 at minimum, across dozens of specialties and healthcare fields, located in over 30 congregations across the United States and Canada. [SBMAA Directory](https://directory.sbmedical.org/)"
+  },
+  {
+   "t": "h",
+   "level": 5,
+   "text": "Benefits of Corporate Partnership"
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "text": "Our Sponsorship Program"
+  },
+  {
+   "t": "p",
+   "text": "The SBMAA has established a program to work with businesses that have shown continuous support or an interest in SBMAA and its successes. SBMAA salutes these businesses and offers opportunities to participate in their events. They receive recognition as Corporate Partners on signage and personal recognition at these events. This is a unique opportunity for business leaders to meet personally and casually with local physicians."
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/kbizz-logo.webp",
+   "alt": "K Business Solutions Inc"
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/exordium-logo.webp",
+   "alt": "Exordium Networks Inc"
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/kbizz-logo.webp",
+   "alt": "K Business Solutions Inc"
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/exordium-logo.webp",
+   "alt": "Exordium Networks Inc"
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/kbizz-logo.webp",
+   "alt": "K Business Solutions Inc"
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/exordium-logo.webp",
+   "alt": "Exordium Networks Inc"
+  },
+  {
+   "t": "p",
+   "text": "Sponsorship Opportunities"
+  }
+ ]
+}
