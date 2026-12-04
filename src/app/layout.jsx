@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ConsentManager from "@/components/ConsentManager";
 import A11yWidget from "@/components/A11yWidget";
+import BackToTop from "@/components/BackToTop";
 import JsonLd from "@/components/JsonLd";
 import { INDEXABLE, ORG, SITE_URL } from "@/lib/site";
 
@@ -81,6 +82,7 @@ export default function RootLayout({ children }) {
         <Footer />
         <ConsentManager gaId={gaId} trackingEnabled={trackingEnabled} />
         <A11yWidget />
+        <BackToTop />
         <JsonLd data={orgLd} />
       </body>
     </html>

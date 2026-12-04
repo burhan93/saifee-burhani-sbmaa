@@ -74,3 +74,13 @@ replacing demo imagery; inner templates without reference frames. Approval statu
 | Lighthouse home, desktop | 100 / 100 / 100; LCP 0.5 s; TBT 0 ms |
 | W3C Nu all routes / axe 62 scans / 186 page-widths / keyboard 15 | PASSED / 0 violations / 0 issues / 15 PASSED |
 | Real-device behaviour | UNTESTED (headless Chromium only) |
+
+## Re-check after the back-to-top button (2026-12-04)
+
+| Check | Result |
+| --- | --- |
+| Button script (desktop + mobile): hidden at top, shown after scroll, ring 50.0% at half scroll and full at the bottom, Enter/tap scrolls to top, focus to top of page, next Tab in header, hides again, instant jump with reduced motion, no JS errors | PASSED 21/21 |
+| Accessibility + back-to-top buttons clear of the cookie bar and of each other at 320 / 375 / 390 / 768 / 1024 / 1366 / 1440 / 1920 | PASSED 8/8 (accessibility button was covered at 320–1366 before the fix) |
+| axe on a scrolled page with the button visible, idle and focused, desktop + mobile | PASSED, 0 violations |
+| W3C Nu all routes / axe 62 scans / 186 page-widths / keyboard 15 | PASSED / 0 violations / 0 issues / 15 PASSED |
+| Screen reader announcement of the button | UNTESTED |

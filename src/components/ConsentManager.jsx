@@ -43,6 +43,7 @@ export default function ConsentManager({ gaId, trackingEnabled }) {
   const [draft, setDraft] = useState({ analytics: false, advertising: false });
   const dialogRef = useRef(null);
   const openerRef = useRef(null);
+  const barRef = useRef(null);
 
   const loadOptional = useCallback(
     (c) => {
@@ -94,6 +95,25 @@ export default function ConsentManager({ gaId, trackingEnabled }) {
     document.body.classList.toggle("has-cookie-bar", ready && !consent);
   }, [ready, consent]);
 
+  // Publish the bar's real height so floating buttons (accessibility, back to top) sit above it at
+  // every width; the bar wraps to several lines on phones and tablets.
+  useEffect(() => {
+    const bar = barRef.current;
+    const root = document.documentElement;
+    if (!bar) {
+      root.style.removeProperty("--cookie-bar-h");
+      return undefined;
+    }
+    const set = () => root.style.setProperty("--cookie-bar-h", `${Math.ceil(bar.getBoundingClientRect().height)}px`);
+    set();
+    const ro = new ResizeObserver(set);
+    ro.observe(bar);
+    return () => {
+      ro.disconnect();
+      root.style.removeProperty("--cookie-bar-h");
+    };
+  }, [ready, consent]);
+
   const openPrefs = useCallback(() => {
     openerRef.current = document.activeElement;
     setDraft({ analytics: !!consent?.analytics, advertising: !!consent?.advertising && !gpc });
@@ -113,7 +133,7 @@ export default function ConsentManager({ gaId, trackingEnabled }) {
   return (
     <>
       {ready && !consent && (
-        <section className="cookie-bar" aria-label="Cookie consent">
+        <section ref={barRef} className="cookie-bar" aria-label="Cookie consent">
           <div className="container">
             <p>
               We use strictly necessary storage to run this website. With your permission we may also use optional
