@@ -3,10 +3,11 @@ import { NAV, ORG } from "@/lib/site";
 import NavMenu from "./NavMenu";
 import { Mail, Question, SocialIcon } from "./Icons";
 import SmartLink from "./SmartLink";
+import StickyHeader from "./StickyHeader";
 
 export default function Header() {
   return (
-    <header className="site-header">
+    <StickyHeader>
       <div className="topbar">
         <div className="container">
           <ul className="topbar__info">
@@ -30,7 +31,7 @@ export default function Header() {
       <div className="header-bar">
         <div className="header-bar__inner">
           <Link href="/" className="brand">
-            <img src="/wp-content/themes/sbmaa/images/logo/sbmaa-header-logo.png" alt={`${ORG.name} home`} width="406" height="110" />
+            <img src="/wp-content/themes/sbmaa/images/logo/sbmaa-header-logo-white.png" alt={`${ORG.name} home`} width="406" height="110" />
           </Link>
           <NavMenu items={NAV} />
           <Link href="/contact-us/" className="header-cta">
@@ -42,6 +43,6 @@ export default function Header() {
           </Link>
         </div>
       </div>
-    </header>
+    </StickyHeader>
   );
 }

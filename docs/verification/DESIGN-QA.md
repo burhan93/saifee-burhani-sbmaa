@@ -35,6 +35,18 @@ Note: the cookie bar is position-fixed, so in full-page captures it appears part
 
 ## Visual differences requiring design-owner approval
 
-See `docs/design-inventory.md` §Deviations: white logo plate; grouped navigation; 1279px mobile
+See `docs/design-inventory.md` §Deviations and §Client-requested changes: white logo, red accent, sticky header, home animations; grouped navigation; 1279px mobile
 breakpoint; cookie bar + accessibility widget + footer legal block; click-to-load embeds; SBMAA photos
 replacing demo imagery; inner templates without reference frames. Approval status: **PENDING**.
+
+## Re-check after client changes (2026-12-04)
+
+| Check | Result |
+| --- | --- |
+| Overflow + console errors, 31 pages × 6 widths (after fixing side-reveal overflow with `main { overflow-x: clip }`) | PASSED, 0 issues |
+| W3C Nu, all routes | PASSED, 0 errors / 0 warnings |
+| axe-core WCAG 2.2 AA, 62 scans | PASSED, 0 violations |
+| Keyboard script | PASSED 15/15 |
+| Reduced motion: no reveal hiding; JS disabled: nothing hidden | PASSED |
+| Lighthouse home (indexable build): mobile 89 / 99 / 99 (first run cold), desktop 100; LCP 1.8 s mobile (warm), CLS ≤ 0.012 | PASSED |
+| Screenshots in this folder regenerated (scrolled first so revealed sections appear) | Done |

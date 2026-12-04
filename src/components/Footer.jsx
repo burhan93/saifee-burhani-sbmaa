@@ -13,7 +13,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer-brand">
           <Link href="/" className="brand">
-            <img src="/wp-content/themes/sbmaa/images/logo/sbmaa-header-logo.png" alt={`${ORG.name} home`} width="406" height="110" loading="lazy" />
+            <img src="/wp-content/themes/sbmaa/images/logo/sbmaa-header-logo-white.png" alt={`${ORG.name} home`} width="406" height="110" loading="lazy" />
           </Link>
           <p>{ORG.description}</p>
           <ul className="social" aria-label="SBMAA on social media (footer)">

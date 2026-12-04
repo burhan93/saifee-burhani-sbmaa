@@ -38,7 +38,8 @@ const nextConfig = {
   trailingSlash: true, // matches the legacy WordPress URL convention (every indexed URL ends in "/")
   poweredByHeader: false,
   reactStrictMode: true,
-  images: { formats: ["image/avif", "image/webp"], minimumCacheTTL: 2678400 },
+  // qualities: 75 = default; 90 = home page photography (client asked for crisper photos).
+  images: { formats: ["image/avif", "image/webp"], qualities: [75, 90], minimumCacheTTL: 2678400 },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },

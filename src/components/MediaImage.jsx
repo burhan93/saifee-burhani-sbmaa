@@ -7,15 +7,15 @@ import media from "@/content/media.json";
  * Large sources, or any image given an explicit `sizes`, use next/image (responsive
  * AVIF/WebP); other small pre-optimized thumbnails are served as-is.
  */
-export default function MediaImage({ src, alt, sizes = "100vw", priority = false, className, fill = false }) {
+export default function MediaImage({ src, alt, sizes = "100vw", priority = false, className, fill = false, quality }) {
   const dim = media[src];
   if (fill) {
-    return <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className={className} style={{ objectFit: "cover" }} />;
+    return <Image src={src} alt={alt} fill sizes={sizes} priority={priority} quality={quality} className={className} style={{ objectFit: "cover" }} />;
   }
   // next/image for everything with known dimensions: it serves a resized AVIF/WebP for the
   // displayed size (sizes) instead of the full original.
-  if (dim && (dim[0] > 640 || sizes !== "100vw")) {
-    return <Image src={src} alt={alt} width={dim[0]} height={dim[1]} sizes={sizes} priority={priority} className={className} />;
+  if (dim && (dim[0] > 640 || sizes !== "100vw" || quality)) {
+    return <Image src={src} alt={alt} width={dim[0]} height={dim[1]} sizes={sizes} priority={priority} quality={quality} className={className} />;
   }
   return (
     <img

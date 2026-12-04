@@ -33,6 +33,7 @@ gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user
 gtag('set','ads_data_redaction',true);
 try{var c=JSON.parse(localStorage.getItem('sbmaa-consent-v1')||'null');if(c){var g=navigator.globalPrivacyControl===true;var a=c.advertising&&!g;gtag('consent','update',{analytics_storage:c.analytics?'granted':'denied',ad_storage:a?'granted':'denied',ad_user_data:a?'granted':'denied',ad_personalization:a?'granted':'denied'});}}catch(e){}
 try{var s=JSON.parse(localStorage.getItem('sbmaa-a11y-v1')||'null');if(s){var d=document.documentElement;d.style.setProperty('--a11y-scale',String(s.scale||1));['contrast','links','motion','spacing'].forEach(function(k){if(s[k])d.classList.add('a11y-'+k);});}}catch(e){}
+try{var de=document.documentElement;if(location.pathname==='/'&&!de.classList.contains('a11y-motion')&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))de.classList.add('js-reveal');}catch(e){}
 `;
 
 const orgLd = {
@@ -67,7 +68,7 @@ export default function RootLayout({ children }) {
   const gaId = process.env.NEXT_PUBLIC_GA4_ID || "";
   const trackingEnabled = INDEXABLE && process.env.VERCEL_ENV !== "preview" && !!gaId;
   return (
-    <html lang="en-US" className={`${roboto.variable} ${openSans.variable}`}>
+    <html lang="en-US" className={`${roboto.variable} ${openSans.variable}`} suppressHydrationWarning>
       <head>
         <script id="consent-boot" dangerouslySetInnerHTML={{ __html: BOOT }} />
       </head>

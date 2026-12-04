@@ -15,7 +15,7 @@
 
 | Token | Value | Implemented in |
 | --- | --- | --- |
-| Primary blue | `#125fcd` | `--c-primary` |
+| Primary accent | `#a32227` SBMAA red (client change 2026-12-04; reference blue was `#125fcd`) | `--c-primary`, hover `#82191d` |
 | Navy (dark sections, top bar) | `#29313c` | `--c-navy` |
 | Footer | `#1d222a` | `--c-footer` |
 | Body text | `#2f2f2f` | `--c-text` |
@@ -51,8 +51,9 @@ officers grid + profiles, testimonials quote grid, sponsor tiers (price cards), 
 
 ## Deviations from the reference (documented, need design approval)
 
-1. **White logo plate in the header.** The SBMAA logo is dark red on transparent; on the reference's
-   transparent header over a photo it was illegible, so it sits on a white plate. NEEDS CONFIRMATION.
+1. **Logo.** ~~White plate~~ — replaced 2026-12-04 at the client's request by a white version of the logo
+   (`sbmaa-header-logo-white.png`, generated from the original's alpha channel) in the header and footer.
+   The original colour logo is kept for schema/social use.
 2. **Navigation grouping.** The legacy site has more top-level items than the reference header holds;
    items are grouped into About / Programs / Conferences / Members dropdowns. Every legacy destination
    is kept. NEEDS CONFIRMATION (design + SEO).
@@ -67,3 +68,14 @@ officers grid + profiles, testimonials quote grid, sponsor tiers (price cards), 
 - Figma/XD frames, mobile variants, hover/focus/error states, approval record → NEEDS CONFIRMATION.
 - High-resolution / vector logo (only the legacy 406×110 PNG exists) → requested in `docs/BLOCKERS.md`.
 - `ashara-clinics-cover.webp` (used only by the legacy `/home-v3/` demo page) could not be downloaded → not needed by the new build; logged in BLOCKERS.
+
+## Client-requested changes (2026-12-04)
+
+| # | Request | Implementation |
+| --- | --- | --- |
+| 1 | White logo, no white background, header + footer | `sbmaa-header-logo-white.png`; `.brand` plate removed |
+| 2 | Sticky header | Header is `position: fixed`; after 40px of scroll the top bar collapses and the bar turns solid navy with a shadow (`StickyHeader.jsx`); `scroll-padding-top` keeps anchors clear of it |
+| 3 | Crisper home photos | Home images served at quality 90 (was 75); hero photo shown at full strength under a navy gradient instead of 28% opacity; the two 450×280 founding-Ijtemaa collage photos replaced by 1600×1200 SBMAA photos of the Chicago Ijtemaa. **Limit:** most legacy originals are only 1200px wide (hero 1200×800, membership panel 680×400, video thumbnails 480×270) — no larger files exist on the legacy site, so full-width/retina sharpness needs original camera files from SBMAA |
+| 4 | Blue → red `#a32227` | `--c-primary` and every blue tint replaced with red tints chosen for WCAG AA contrast on white and navy |
+| 5 | Home-page animations | Hero entrance + background zoom; scroll reveals (fade/slide/zoom, staggered) on every home section; counter count-up; hover lift/zoom on cards and images; arrow nudge on links. Off for `prefers-reduced-motion` and the widget's "stop motion"; 3s fail-safe so content can never stay hidden |
+| 6 | Hero background | `/wp-content/uploads/sbmaa-2024-conference-1484.jpg` |

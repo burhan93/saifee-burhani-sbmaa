@@ -7,7 +7,7 @@ export default function PreFooter() {
   return (
     <aside className="prefooter" aria-labelledby="prefooter-title">
       <div className="container">
-        <div className="prefooter__box">
+        <div className="prefooter__box" data-reveal="up">
           <div>
             <h2 id="prefooter-title">
               Support The Work Of <strong>SBMAA</strong>

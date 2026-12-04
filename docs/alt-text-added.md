@@ -17,8 +17,9 @@ Rules applied: describe the photograph first; no keyword stuffing; decorative im
 | `app/donate/page.jsx` | `/wp-content/uploads/wiretransfer-details-1.webp` | SBMAA wire transfer and Zelle payment details. For a text version, email info@sbmedical.org. |
 | `app/officers/page.jsx` | `{o.photo}` | Portrait of ${o.name} |
 | `app/officers/page.jsx` | `{o.photo}` | *(empty — decorative)* |
-| `app/page.jsx` | `/wp-content/uploads/sbmaa-2024-conference-1310.jpg` | *(empty — decorative)* |
-| `app/page.jsx` | `/wp-content/uploads/sbmaa-gallery-03.webp` | Members of the community seated in a hall during the SBMAA founding Ijtemaa |
+| `app/page.jsx` | `/wp-content/uploads/sbmaa-2024-conference-1484.jpg` (hero, changed 2026-12-04) | *(empty — decorative)* |
+| `app/page.jsx` | `/wp-content/uploads/report-araz_52.webp` | SBMAA members leaning in to review printed materials together at the Ijtemaa in Chicago |
+| `app/page.jsx` | `/wp-content/uploads/report-araz_53.webp` | Attendees seated in a meeting room listening to a speaker at the Ijtemaa in Chicago |
 | `app/page.jsx` | `{c.img}` | ${c.title}, ${c.place} |
 | `app/page.jsx` | `/wp-content/uploads/sbmaa-2024-conference-1179.jpg` | Attendees posing together at the SBMAA 2024 conference in Los Angeles |
 | `app/page.jsx` | `/wp-content/uploads/sbmaa-2024-conference-1298.jpg` | *(empty — decorative)* |
@@ -28,7 +29,7 @@ Rules applied: describe the photograph first; no keyword stuffing; decorative im
 | `components/Header.jsx`, `components/Footer.jsx` | `/wp-content/themes/sbmaa/images/logo/sbmaa-header-logo.png` | ${ORG.name} home |
 | `components/PageHero.jsx` | `{image}` | *(empty — decorative)* |
 
-Dynamic patterns: conference cards use `"{title}, {place}"` (e.g. "SBMAA Annual Medical Conference 2024, Los Angeles, CA"); officer grid portraits use `"Portrait of {name}"` with the verified name and credentials; the repeated portrait beside each full profile is `alt=""` because the name heading is adjacent. Logos: "Saifee Burhani Medical Association America home" (header/footer link).
+Dynamic patterns: conference cards use `"{title}, {place}"` (e.g. "SBMAA Annual Medical Conference 2024, Los Angeles, CA"); officer grid portraits use `"Portrait of {name}"` with the verified name and credentials; the repeated portrait beside each full profile is `alt=""` because the name heading is adjacent. Logos: "Saifee Burhani Medical Association America home" (header/footer link, white logo version).
 
 ## 2. Alt text migrated from the legacy site (content JSON)
 
