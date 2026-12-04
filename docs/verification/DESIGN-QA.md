@@ -62,3 +62,19 @@ replacing demo imagery; inner templates without reference frames. Approval statu
 | axe-core WCAG 2.2 AA, 62 scans | PASSED, 0 violations |
 | Keyboard script | PASSED 15/15 |
 | Screen reader test of the lightbox | UNTESTED |
+
+## Re-check after the animated hero (2026-12-04)
+
+| Check | Result |
+| --- | --- |
+| Hero renders (WebGL live), no console errors, no horizontal scroll at 1440 / 390 | PASSED |
+| Reduced motion: two captures 1.2 s apart are identical (still frame) | PASSED |
+| White hero text over the animated background, worst pixel behind the text block | PASSED: 7.5:1 desktop, 8.1:1 mobile, 6.6:1 still frame (≥ 4.5:1) |
+| Lighthouse home, mobile (3 runs) | Perf 99 / 96 / 98, A11y 100, BP 100; LCP 0.9 s; TBT 100–210 ms; CLS 0.012 |
+| Lighthouse home, desktop | 100 / 100 / 100; LCP 0.2 s; TBT 0 ms |
+| W3C Nu all routes / axe 62 scans / 186 page-widths / keyboard 15 | PASSED / 0 violations / 0 issues / 15 PASSED |
+| Real-device GPU and battery behaviour | UNTESTED (headless Chromium with software WebGL only) |
+
+Note: the first version scored 68 on mobile (software WebGL under 4× CPU throttle, and the cookie-bar
+text became the LCP element). Fixed by starting the shader after load + idle at reduced resolution and by
+making the hero heading one LCP text block (`<br>` instead of `display: block`).

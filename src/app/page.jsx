@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { ORG } from "@/lib/site";
+import BellField from "@/components/BellField";
 import MediaImage from "@/components/MediaImage";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import SmartLink from "@/components/SmartLink";
@@ -93,13 +94,13 @@ export default function HomePage() {
       {/* HERO */}
       <section className="hero" aria-labelledby="home-title">
         <div className="hero__bg">
-          <MediaImage src="/wp-content/uploads/sbmaa-2024-conference-1484.jpg" alt="" fill priority sizes="100vw" quality={90} />
+          <BellField />
         </div>
         <div className="container">
           <div className="hero__content">
             <span className="hero__kicker hero-in" style={{ "--hero-delay": "100ms" }}>For Dawoodi Bohra Healthcare Professionals</span>
             <h1 id="home-title" className="hero-in" style={{ "--hero-delay": "220ms" }}>
-              Saifee Burhani Medical <strong>Association America</strong>
+              Saifee Burhani Medical<br /> <strong>Association America</strong>
             </h1>
             <p className="hero-in" style={{ "--hero-delay": "380ms" }}>{ORG.description}</p>
             <Link href="/about-us/" className="btn btn--light hero-in" style={{ "--hero-delay": "520ms" }}>
