@@ -370,7 +370,7 @@ html { scroll-padding-top: 110px; }
 
 /* Testimonial (design: image left, floating white card right, counters) */
 .testimonial-block { display: grid; grid-template-columns: 624fr 626fr; align-items: center; }
-.testimonial-block__media img { width: 100%; aspect-ratio: 624 / 750; object-fit: cover; }
+.testimonial-block__media img { width: 100%; object-fit: cover; }
 .testimonial-card { background: var(--c-white); box-shadow: var(--shadow-lift); padding: 60px; margin-left: -40px; position: relative; }
 .quote { margin: 0 0 22px; padding: 0; }
 .quote p { font-size: 1rem; }
