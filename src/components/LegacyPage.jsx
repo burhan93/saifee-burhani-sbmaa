@@ -5,7 +5,7 @@ import PageHero from "./PageHero";
 import PreFooter from "./PreFooter";
 
 /** Inner page built from preserved legacy content, rendered in the approved design template. */
-export default function LegacyPage({ path, id, heroImage, embedTitles, before, after, aside }) {
+export default function LegacyPage({ path, id, heroImage, embedTitles, before, after, aside, lightbox = false }) {
   const r = getRoute(path);
   const page = content[id];
   if (!page) throw new Error(`Missing content: ${id}`);
@@ -16,7 +16,7 @@ export default function LegacyPage({ path, id, heroImage, embedTitles, before, a
         <div className={`container${aside ? " layout-sidebar" : ""}`}>
           <div>
             {before}
-            <ContentBlocks blocks={page.blocks} embedTitles={embedTitles} />
+            <ContentBlocks blocks={page.blocks} embedTitles={embedTitles} lightbox={lightbox} />
             {after}
           </div>
           {aside && <aside aria-label={`More about ${r.h1 || r.title}`}>{aside}</aside>}

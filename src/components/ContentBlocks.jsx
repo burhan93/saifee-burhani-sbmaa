@@ -3,6 +3,9 @@ import Inline from "./Inline";
 import SmartLink from "./SmartLink";
 import MediaImage from "./MediaImage";
 import { Arrow } from "./Icons";
+import Lightbox from "./Lightbox";
+
+const IMAGE_FILE = /\.(jpe?g|png|webp|gif|avif)$/i;
 
 /**
  * Renders migrated legacy content blocks inside the approved design's typography.
@@ -23,10 +26,14 @@ function stripMd(t) {
   return t.replace(/\*\*/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
 }
 
-export default function ContentBlocks({ blocks, embedTitles = {}, startLevel = 2 }) {
+export default function ContentBlocks({ blocks, embedTitles = {}, startLevel = 2, lightbox = false }) {
   const list = normalizeHeadings(blocks, startLevel);
   let lastHeading = "";
   let embedCount = 0;
+  // Galleries always open in the lightbox; single figures only where the page opts in.
+  const hasLightbox =
+    blocks.some((b) => b.t === "gallery" && b.items.some((it) => IMAGE_FILE.test(it.href || it.src))) ||
+    (lightbox && blocks.some((b) => b.t === "img"));
   return (
     <div className="prose prose--wide">
       {list.map((b, i) => {
@@ -76,20 +83,37 @@ export default function ContentBlocks({ blocks, embedTitles = {}, startLevel = 2
           case "img":
             return (
               <figure key={i} className="figure">
-                <MediaImage src={b.src} alt={b.alt} sizes="(max-width: 1310px) 100vw, 1270px" />
+                {lightbox ? (
+                  <a href={b.src} className="zoomable" data-lightbox="page-images" data-caption={b.alt}>
+                    <MediaImage src={b.src} alt={b.alt} sizes="(max-width: 1310px) 100vw, 1270px" />
+                    <span className="visually-hidden"> (view full size)</span>
+                  </a>
+                ) : (
+                  <MediaImage src={b.src} alt={b.alt} sizes="(max-width: 1310px) 100vw, 1270px" />
+                )}
               </figure>
             );
           case "gallery":
             return (
               <ul key={i} className="gallery" aria-label={lastHeading ? `${lastHeading} photo gallery` : "Photo gallery"}>
-                {b.items.map((it, j) => (
-                  <li key={j}>
-                    <a href={it.href || it.src} target="_blank" rel="noopener noreferrer">
-                      <MediaImage src={it.src} alt={`${it.alt}${b.items.length > 1 ? ` — photo ${j + 1}` : ""}`} sizes="(max-width: 640px) 100vw, 300px" />
-                      <span className="visually-hidden"> (full-size image opens in a new tab)</span>
-                    </a>
-                  </li>
-                ))}
+                {b.items.map((it, j) => {
+                  const href = it.href || it.src;
+                  const alt = `${it.alt}${b.items.length > 1 ? ` — photo ${j + 1}` : ""}`;
+                  return (
+                    <li key={j}>
+                      {IMAGE_FILE.test(href) ? (
+                        <a href={href} className="zoomable" data-lightbox={`gallery-${i}`} data-caption={alt}>
+                          <MediaImage src={it.src} alt={alt} sizes="(max-width: 640px) 100vw, 300px" />
+                          <span className="visually-hidden"> (view full size)</span>
+                        </a>
+                      ) : (
+                        <SmartLink href={href}>
+                          <MediaImage src={it.src} alt={alt} sizes="(max-width: 640px) 100vw, 300px" />
+                        </SmartLink>
+                      )}
+                    </li>
+                  );
+                })}
               </ul>
             );
           case "embed": {
@@ -101,6 +125,7 @@ export default function ContentBlocks({ blocks, embedTitles = {}, startLevel = 2
             return null;
         }
       })}
+      {hasLightbox && <Lightbox />}
     </div>
   );
 }

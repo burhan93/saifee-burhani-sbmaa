@@ -6,5 +6,5 @@ const PATH = "/news-and-events/";
 export const metadata = pageMetadata(PATH, { image: "/wp-content/uploads/saifee-hospital-alliance-01.webp" });
 
 export default function Page() {
-  return <LegacyPage path={PATH} id="news-and-events" heroImage="/wp-content/uploads/saifee-hospital-alliance-01.webp" />;
+  return <LegacyPage lightbox path={PATH} id="news-and-events" heroImage="/wp-content/uploads/saifee-hospital-alliance-01.webp" />;
 }

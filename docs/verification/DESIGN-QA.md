@@ -50,3 +50,15 @@ replacing demo imagery; inner templates without reference frames. Approval statu
 | Reduced motion: no reveal hiding; JS disabled: nothing hidden | PASSED |
 | Lighthouse home (indexable build): mobile 89 / 99 / 99 (first run cold), desktop 100; LCP 1.8 s mobile (warm), CLS ≤ 0.012 | PASSED |
 | Screenshots in this folder regenerated (scrolled first so revealed sections appear) | Done |
+
+## Re-check after submenu + lightbox changes (2026-12-04)
+
+| Check | Result |
+| --- | --- |
+| Lightbox script: opens without navigating, correct counter, image loads, arrows + buttons, focus stays in dialog, Esc returns focus, backdrop closes, no console errors; axe on open dialog | PASSED, 0 violations |
+| Image links still opening a new tab on the 6 lightbox pages | PASSED, 0 remaining |
+| Overflow + console errors, 31 pages × 6 widths | PASSED, 0 issues |
+| W3C Nu, all routes | PASSED, 0 errors |
+| axe-core WCAG 2.2 AA, 62 scans | PASSED, 0 violations |
+| Keyboard script | PASSED 15/15 |
+| Screen reader test of the lightbox | UNTESTED |

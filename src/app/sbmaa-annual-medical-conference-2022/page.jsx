@@ -8,5 +8,5 @@ const PATH = "/sbmaa-annual-medical-conference-2022/";
 export const metadata = pageMetadata(PATH, { image: "/wp-content/uploads/conference_2022_010.webp" });
 
 export default function Page() {
-  return <LegacyPage path={PATH} id="sbmaa-annual-medical-conference-2022" heroImage="/wp-content/uploads/conference_2022_010.webp" embedTitles={["SBMAA Annual Medical Conference 2022 video playlist"]} before={<PostMeta path={PATH} page={content["sbmaa-annual-medical-conference-2022"]} />} />;
+  return <LegacyPage lightbox path={PATH} id="sbmaa-annual-medical-conference-2022" heroImage="/wp-content/uploads/conference_2022_010.webp" embedTitles={["SBMAA Annual Medical Conference 2022 video playlist"]} before={<PostMeta path={PATH} page={content["sbmaa-annual-medical-conference-2022"]} />} />;
 }

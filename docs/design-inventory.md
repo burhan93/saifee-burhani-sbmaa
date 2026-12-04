@@ -79,3 +79,10 @@ officers grid + profiles, testimonials quote grid, sponsor tiers (price cards), 
 | 4 | Blue → red `#a32227` | `--c-primary` and every blue tint replaced with red tints chosen for WCAG AA contrast on white and navy |
 | 5 | Home-page animations | Hero entrance + background zoom; scroll reveals (fade/slide/zoom, staggered) on every home section; counter count-up; hover lift/zoom on cards and images; arrow nudge on links. Off for `prefers-reduced-motion` and the widget's "stop motion"; 3s fail-safe so content can never stay hidden |
 | 6 | Hero background | `/wp-content/uploads/sbmaa-2024-conference-1484.jpg` |
+
+### Second round (2026-12-04)
+
+| # | Request | Implementation |
+| --- | --- | --- |
+| 7 | Modern, elegant submenus | Desktop: white rounded panel with a red top edge, caret and layered shadow; fades and slides in; items get a soft red background plus a growing accent line on hover/focus/current page. Mobile: indented items on a lighter navy panel with the same accent line |
+| 8 | Conference and News & Events images open in a lightbox, not a new tab | `Lightbox.jsx` (native `<dialog>`): photos on `/conference/`, `/conference-2025/`, `/news-and-events/` and the 2022/2023/2024 conference posts open full-size in an overlay with caption, "n / total" counter, previous/next buttons, arrow keys, swipe, Esc/backdrop to close, and focus returned to the photo. Links keep the image URL, so they still work without JavaScript. `/conferences/` cards are navigation to conference pages, so they are unchanged |
