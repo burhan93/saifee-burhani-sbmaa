@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { ORG } from "@/lib/site";
-import BellField from "@/components/BellField";
+import ConstellationField from "@/components/ConstellationField";
 import MediaImage from "@/components/MediaImage";
 import RevealOnScroll from "@/components/RevealOnScroll";
 import SmartLink from "@/components/SmartLink";
@@ -94,8 +94,9 @@ export default function HomePage() {
       {/* HERO */}
       <section className="hero" aria-labelledby="home-title">
         <div className="hero__bg">
-          <BellField />
+          <MediaImage src="/wp-content/uploads/sbmaa-2024-conference-1484.jpg" alt="" fill priority sizes="100vw" quality={90} />
         </div>
+        <ConstellationField />
         <div className="container">
           <div className="hero__content">
             <span className="hero__kicker hero-in" style={{ "--hero-delay": "100ms" }}>For Dawoodi Bohra Healthcare Professionals</span>

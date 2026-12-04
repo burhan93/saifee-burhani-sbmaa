@@ -63,18 +63,14 @@ replacing demo imagery; inner templates without reference frames. Approval statu
 | Keyboard script | PASSED 15/15 |
 | Screen reader test of the lightbox | UNTESTED |
 
-## Re-check after the animated hero (2026-12-04)
+## Re-check after the constellation hero overlay (2026-12-04)
 
 | Check | Result |
 | --- | --- |
-| Hero renders (WebGL live), no console errors, no horizontal scroll at 1440 / 390 | PASSED |
-| Reduced motion: two captures 1.2 s apart are identical (still frame) | PASSED |
-| White hero text over the animated background, worst pixel behind the text block | PASSED: 7.5:1 desktop, 8.1:1 mobile, 6.6:1 still frame (≥ 4.5:1) |
-| Lighthouse home, mobile (3 runs) | Perf 99 / 96 / 98, A11y 100, BP 100; LCP 0.9 s; TBT 100–210 ms; CLS 0.012 |
-| Lighthouse home, desktop | 100 / 100 / 100; LCP 0.2 s; TBT 0 ms |
+| Overlay renders over the photo, no console errors, no horizontal scroll at 1440 / 390 | PASSED |
+| Reduced motion: still frame (no animation loop) | PASSED |
+| White hero text, worst single pixel behind the text block (3 random layouts) | PASSED: 6.2–6.7:1 desktop, 5.4–6.0:1 mobile, 6.4–6.8:1 still frame (≥ 4.5:1). First mask let nodes reach 1.65:1 at the right end of the headline; mask strengthened |
+| Lighthouse home, mobile (3 runs) | Perf 93 / 100 / 99, A11y 100, BP 100; LCP 1.8 s (hero photo, as before); TBT 60–310 ms; CLS 0.012 |
+| Lighthouse home, desktop | 100 / 100 / 100; LCP 0.5 s; TBT 0 ms |
 | W3C Nu all routes / axe 62 scans / 186 page-widths / keyboard 15 | PASSED / 0 violations / 0 issues / 15 PASSED |
-| Real-device GPU and battery behaviour | UNTESTED (headless Chromium with software WebGL only) |
-
-Note: the first version scored 68 on mobile (software WebGL under 4× CPU throttle, and the cookie-bar
-text became the LCP element). Fixed by starting the shader after load + idle at reduced resolution and by
-making the hero heading one LCP text block (`<br>` instead of `display: block`).
+| Real-device behaviour | UNTESTED (headless Chromium only) |
