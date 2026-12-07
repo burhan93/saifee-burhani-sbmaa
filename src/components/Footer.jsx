@@ -68,8 +68,8 @@ export default function Footer() {
             © {YEAR} {ORG.name}. All rights reserved where applicable. Third-party materials remain the property of
             their respective owners. Use of copyrighted materials is subject to applicable laws and licensing terms.
           </p>
-          {/* PART 3 — credit */}
-          <p>
+          {/* PART 3 — credit (client request 2026-12-07: bold on a white background) */}
+          <p className="footer-credit">
             SEO &amp; AI Powered by{" "}
             <a href={CREDIT.href} target="_blank" rel="noopener noreferrer">
               {CREDIT.label}
