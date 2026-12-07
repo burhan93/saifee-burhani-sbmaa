@@ -437,6 +437,8 @@ html { scroll-padding-top: 110px; }
 .site-footer a { color: #fff; }
 .footer-brand { text-align: center; max-width: 640px; margin: 0 auto; padding-bottom: 30px; }
 .footer-brand .brand { justify-content: center; }
+.footer-brand .brand img { width: 354px; max-width: 100%; } /* 1.5x the header logo (client request 2026-12-07) */
+@media (max-width: 1279px) { .footer-brand .brand img { width: 270px; } }
 .footer-brand p { margin: 16px 0; }
 .footer-brand .social { justify-content: center; }
 .footer-cols { display: grid; grid-template-columns: 1fr 1fr 1.3fr 1.5fr; gap: 40px; padding: 50px 0; border-top: 1px solid rgba(255,255,255,0.1); }
