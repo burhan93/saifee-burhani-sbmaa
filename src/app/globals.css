@@ -451,7 +451,7 @@ html { scroll-padding-top: 110px; }
 .footer-legal { border-top: 1px solid rgba(255,255,255,0.1); padding: 26px 0 30px; display: grid; gap: 14px; font-size: 0.8125rem; color: #c9cdd3; }
 .footer-legal p { margin: 0; }
 .footer-legal .footer-credit {
-  justify-self: start; background: var(--c-white); color: var(--c-navy-deep); font-weight: 700;
+  justify-self: center; text-align: center; background: var(--c-white); color: var(--c-navy-deep); font-weight: 700;
   padding: 8px 16px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.18);
 }
 .footer-credit a { color: var(--c-primary); text-underline-offset: 3px; }
