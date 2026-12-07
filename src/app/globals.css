@@ -142,9 +142,9 @@ a:hover { color: var(--c-primary-dark); }
 .topbar__info li { display: flex; align-items: center; gap: 9px; }
 .topbar__info svg { width: 16px; height: 16px; opacity: 0.85; }
 .social { display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; }
-.social a { display: inline-flex; width: 32px; height: 32px; align-items: center; justify-content: center; border-radius: 50%; color: inherit; }
+.social a { display: inline-flex; width: 48px; height: 48px; align-items: center; justify-content: center; border-radius: 50%; color: inherit; }
 .social a:hover { background: rgba(255, 255, 255, 0.12); }
-.social svg { width: 15px; height: 15px; fill: currentColor; }
+.social svg { width: 22.5px; height: 22.5px; fill: currentColor; }
 
 /* ---------- Header ---------- */
 /* Fixed header: overlays the hero at the top of the page (as in the design: top bar 50px + 96px bar);
