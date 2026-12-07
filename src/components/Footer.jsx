@@ -3,6 +3,7 @@ import { CREDIT, FOOTER_MENUS, ORG, POLICY_LINKS } from "@/lib/site";
 import SmartLink from "./SmartLink";
 import { SocialIcon } from "./Icons";
 import PrivacySettingsButton from "./PrivacySettingsButton";
+import LineEndMarker from "./LineEndMarker";
 
 const YEAR = new Date().getFullYear();
 
@@ -78,7 +79,7 @@ export default function Footer() {
           </p>
           {/* PART 4 — policy navigation + privacy settings */}
           <nav className="footer-policy-nav" aria-label="Policies">
-            <ul>
+            <LineEndMarker>
               {POLICY_LINKS.map((l) => (
                 <li key={l.href}>
                   <Link href={l.href}>{l.label}</Link>
@@ -87,7 +88,7 @@ export default function Footer() {
               <li>
                 <PrivacySettingsButton />
               </li>
-            </ul>
+            </LineEndMarker>
           </nav>
         </div>
       </div>

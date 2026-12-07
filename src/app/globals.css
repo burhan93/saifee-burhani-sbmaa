@@ -461,6 +461,7 @@ html { scroll-padding-top: 110px; }
 .footer-credit a:focus-visible { outline: 2px solid var(--c-primary); outline-offset: 2px; }
 .footer-policy-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 0; }
 .footer-policy-nav li:not(:last-child)::after { content: "|"; margin: 0 10px; color: #6b7380; }
+.footer-policy-nav li.is-line-end::after { content: none; }
 .footer-policy-nav a, .footer-policy-nav button { color: #fff; font: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Inner page hero (design: 300px image band, centered H1 + breadcrumb) ---------- */
